@@ -69,9 +69,9 @@ AI voice agents · UK law firms
  Trained on your own services and prices
  Ask about the chatbot 
  Hear one answer
- Ring the line and judge it yourself 
- This number is a demonstration only, and no firm is behind it. Please do not share real details of a legal matter when you ring.
- Ring the demo line on 023 8256 0271 
+ Try the demo and judge it yourself 
+ This number is a demonstration only, and no firm is behind it. Please do not share real details of a legal matter when you try it.
+ Try the solicitors demo in your browser: https://www.antekautomation.com/demo/solicitors?from=aivoiceagentsforlawfirms.co.uk 
  How a build runs
  Scoped first, scripted with the firm 
  01 Choose the tasks
