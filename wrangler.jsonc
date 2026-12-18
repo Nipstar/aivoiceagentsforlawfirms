@@ -6,5 +6,15 @@
     "directory": "./public",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "aivoiceagentsforlawfirms.co.uk/*",
+      "zone_name": "aivoiceagentsforlawfirms.co.uk"
+    },
+    {
+      "pattern": "www.aivoiceagentsforlawfirms.co.uk/*",
+      "zone_name": "aivoiceagentsforlawfirms.co.uk"
+    }
+  ]
 }
